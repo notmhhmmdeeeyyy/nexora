@@ -218,6 +218,17 @@ section{scroll-margin-top:88px}
 .footer-links a:hover{color:#4565ed}
 @media(max-width:760px){.info-layout,.contact-layout{grid-template-columns:1fr;gap:20px}.contact-form{padding:17px}.footer-links{width:100%;order:3}.unit-pair{gap:6px}}
 
+
+/* Helpful original content sections */
+.guide-grid,.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.guide-card,.faq-card{border:1px solid var(--line);border-radius:15px;padding:20px;background:#fff}
+.guide-card h3,.faq-card h3{margin:0 0 8px;font-size:1.05rem}
+.guide-card p,.faq-card p{margin:0;color:var(--muted);font-size:.94rem}
+.guide-card ul{margin:10px 0 0;padding-left:19px;color:var(--muted);font-size:.9rem}
+.guide-card li+li{margin-top:5px}
+.notice{margin-top:18px;padding:14px 16px;border-radius:12px;background:#f5f7ff;border:1px solid #e3e9ff;color:#52607a;font-size:.9rem}
+@media(max-width:700px){.guide-grid,.faq-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -225,7 +236,7 @@ section{scroll-margin-top:88px}
   <div class="wrap nav">
     <a class="brand" href="#home">NEXORA<span>.</span></a>
     <nav class="links" id="links">
-      <a href="#home">Home</a><a href="#tools">Free tools</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a><a href="#tools">Free tools</a><a href="#guides">Guides</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
     <a class="navbtn" href="#tools">Explore tools ↗</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">
@@ -368,9 +379,26 @@ section{scroll-margin-top:88px}
   </div>
 </section>
 
+
+<section class="tools-bg" id="guides">
+  <div class="wrap">
+    <div class="section-head"><div><div class="kicker">Simple how-to guides</div><h2>Get better results from each tool.</h2><p class="sub">Short, practical instructions to help you choose the right settings and avoid common mistakes.</p></div></div>
+    <div class="guide-grid">
+      <article class="guide-card"><h3>Text quick-check</h3><p>Paste or type text to see its word and character counts update as you work. Use the case buttons to change the text, then copy the result into your document or message.</p><ul><li>Word counts split text at spaces and line breaks.</li><li>Character counts include spaces and punctuation.</li><li>Review the result before submitting important writing.</li></ul></article>
+      <article class="guide-card"><h3>QR code maker</h3><p>Enter a website address or short text and select Generate QR code. Save the PNG and test it with your phone camera before printing or sharing it.</p><ul><li>Use the complete website address, including https://.</li><li>Keep the QR code large enough to scan when printed.</li><li>Check that the destination is correct and safe to open.</li></ul></article>
+      <article class="guide-card"><h3>Image compressor</h3><p>Choose an image and adjust the quality slider. The tool creates a JPEG copy that is easier to share or upload.</p><ul><li>Lower quality usually means a smaller file.</li><li>The output is JPEG, so transparent areas will become white.</li><li>Keep your original image if you may need full quality later.</li></ul></article>
+      <article class="guide-card"><h3>PDF toolkit</h3><p>Select an action, choose your PDF files and create a new file. Merge combines documents, rotate changes page orientation, and extract keeps only the pages you specify.</p><ul><li>For merging, select at least two PDFs.</li><li>Page numbers start at 1. Ranges such as 2-4 are supported.</li><li>Password-protected or damaged PDFs may not work.</li></ul></article>
+      <article class="guide-card"><h3>Password generator</h3><p>Choose a length and the character groups you want, then generate a password. It is created in your browser using its cryptographic random-number generator.</p><ul><li>Longer passwords are generally harder to guess.</li><li>Use a unique password for each important account.</li><li>Store it in a trusted password manager. Do not share it.</li></ul></article>
+      <article class="guide-card"><h3>Unit converter</h3><p>Choose a measurement type, enter a value, and select the units to convert between. The result updates when you change the value or units.</p><ul><li>Check the selected units before using the result.</li><li>Digital storage uses decimal units in this converter.</li><li>For technical or safety-critical work, verify conversions independently.</li></ul></article>
+      <article class="guide-card"><h3>Image resizer</h3><p>Choose an image, enter the desired width and height in pixels, and keep the aspect-ratio option enabled to avoid stretching the image.</p><ul><li>Use smaller dimensions for smaller display areas.</li><li>Very large dimensions may use more device memory.</li><li>The downloaded result is a PNG image.</li></ul></article>
+    </div>
+    <div class="notice"><strong>Privacy note:</strong> The image, PDF, text and password tools are designed to process your input in your browser. The QR and PDF tools load code libraries from third-party content delivery networks. Avoid entering confidential information into any online tool.</div>
+  </div>
+</section>
+
 <section class="products" id="shop">
   <div class="wrap">
-    <div class="section-head"><div><div class="kicker">The digital shop</div><h2>Useful resources, made simple.</h2><p class="sub">Download our free starter resources and try them out.</p></div></div>
+    <div class="section-head"><div><div class="kicker">The digital shop</div><h2>Useful resources, made simple.</h2><p class="sub">These starter resources are currently free to download. No payment or checkout is required.</p></div></div>
     <div class="grid">
       <article class="card"><div class="product-art">📄</div><h3>Modern CV Template</h3><p>A clean, blue-accented one-page CV. Edit it in Word, or view the PDF preview first.</p><div class="price-row"><div><div class="price">Free preview</div><div class="demo-label">First release</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="buy" href="Nexora_Modern_CV_Preview.pdf" target="_blank" rel="noopener">Preview</a><a class="buy" href="Nexora_Modern_CV_Template.docx" download>Get DOCX</a></div></div></article>
       <article class="card"><div class="product-art">📊</div><h3>Simple Budget Planner</h3><p>An editable spreadsheet with an overview, transaction tracker and category totals.</p><div class="price-row"><div><div class="price">Free sample</div><div class="demo-label">Ready to use</div></div><a class="buy" href="Nexora_Simple_Budget_Planner.xlsx" download>Get XLSX</a></div></article>
@@ -418,23 +446,38 @@ section{scroll-margin-top:88px}
     <h2>Privacy policy</h2>
     <p class="policy-updated">Last updated: December 29, 2026</p>
     <h3>Information you provide</h3>
-    <p>Nexora does not currently require an account. The text, images, passwords and PDF files entered into the browser-based tools on this page are processed locally in your browser and are not intentionally uploaded to Nexora by those tools. Avoid entering confidential or highly sensitive information into any online tool.</p>
+    <p>Nexora does not currently require an account. The text, images, passwords and PDF files entered into the browser-based tools on this page are processed locally in your browser by those tools and are not intentionally uploaded to Nexora by those tools. The Contact form uses a mailto link: when you submit it, your email application opens with the message details filled in. You choose whether to send that email. Avoid entering confidential or highly sensitive information into any online tool.</p>
     <h3>Third-party services</h3>
     <p>The QR code and PDF features load third-party JavaScript libraries from content delivery networks. Your browser may contact those providers to download the libraries, and those providers may receive technical information such as your IP address and browser details. Their own privacy policies apply to those requests.</p>
     <p>This website may be hosted using GitHub Pages. The hosting provider may process standard server and security logs in accordance with its own policies.</p>
     <h3>Cookies, analytics and advertising</h3>
-    <p>Nexora does not currently set its own advertising or analytics cookies, and no advertising service is currently integrated. If analytics, advertising, or other tracking services are added in the future, this policy will be updated before those services are enabled.</p>
+    <p>Nexora does not currently integrate an advertising network or analytics service. The site does not intentionally set its own advertising or analytics cookies. If an advertising, analytics or other tracking provider is added, this policy and any required consent controls must be updated before that provider is enabled.</p>
     <h3>Downloads and external links</h3>
     <p>Digital product files are downloaded to your device. Links to external websites are governed by the privacy practices of those websites, not this policy.</p>
     <h3>Children's privacy</h3>
     <p>Nexora is a general-purpose website and is not designed to collect personal information from children. Please do not submit personal or sensitive information through the tools.</p>
     <h3>Policy updates and contact</h3>
-    <p>This policy may change as Nexora's features change. The latest version will be published on this page. For privacy questions, use the Contact section once the public contact address is enabled.</p>
+    <p>This policy may change as Nexora's features change. The latest version will be published on this page. For privacy questions, use the Contact form. Submitting the form opens your email application with a message addressed to the published contact email. The website does not send or store the message itself.</p>
     <p class="policy-note"><strong>Before advertising is enabled:</strong> this policy must be reviewed and updated to accurately describe the advertising provider, cookies, data use and any consent requirements that apply.</p>
   </div>
 </section>
 </main>
-<footer><div class="wrap foot"><span><strong style="color:#172033">NEXORA.</strong> © 2026 Nexora.</span><span class="footer-links"><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#tools">Free tools</a></span><span>Free tools · Digital resources · Built with care</span></div></footer>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head"><div><div class="kicker">Frequently asked questions</div><h2>A few useful details.</h2><p class="sub">What to know before using Nexora.</p></div></div>
+    <div class="faq-grid">
+      <article class="faq-card"><h3>Are the tools free?</h3><p>Yes. The tools on this page are currently free to use, and no account is required.</p></article>
+      <article class="faq-card"><h3>Are my files uploaded?</h3><p>The text, image, PDF and password tools are designed to process your inputs in your browser. The page does load QR and PDF libraries from third-party content delivery networks.</p></article>
+      <article class="faq-card"><h3>Does Nexora store my password?</h3><p>No. The password generator creates the password in your browser. Nexora does not receive or store the generated password.</p></article>
+      <article class="faq-card"><h3>How do I contact Nexora?</h3><p>Use the contact form. It opens your device's email application with a draft addressed to the contact email. You need to send the email from that application.</p></article>
+      <article class="faq-card"><h3>Are the shop downloads paid?</h3><p>The current starter resources are free downloads. There is no checkout or payment processing on this website.</p></article>
+      <article class="faq-card"><h3>Can I rely on every result?</h3><p>These tools are intended for everyday convenience. Check important results independently, especially for financial, legal, medical, engineering or safety-critical decisions.</p></article>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap foot"><span><strong style="color:#172033">NEXORA.</strong> © 2026 Nexora.</span><span class="footer-links"><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#faq">FAQ</a><a href="#tools">Free tools</a></span><span>Free tools · Digital resources · Built with care</span></div></footer>
 <div class="toast" id="toast" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
